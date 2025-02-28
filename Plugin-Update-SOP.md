@@ -1,19 +1,13 @@
-Below, I’ll provide an example of documentation for managing a WordPress plugin update on GitHub, followed by a template for a Standard Operating Procedure (SOP) for testing the update process. These are structured to be clear, practical, and reusable.
-
----
-
 ### Example Documentation: Managing a WordPress Plugin Update on GitHub
 
-#### Title: Updating the "My Awesome Plugin" WordPress Plugin on GitHub
+#### Title: Updating the "SaaSPress" WordPress Plugin hosted on GitHub
 
 **Overview**  
-This guide outlines the steps to update "My Awesome Plugin" (versioned as a WordPress plugin) on GitHub, including version control, tagging, and preparing the release for distribution via WordPress.org or manual downloads.
+This guide outlines the steps to update "SaaSPress" (versioned as a WordPress plugin) on GitHub, including version control, tagging, and preparing the release for distribution via WordPress.org or manual downloads.
 
 **Prerequisites**  
-- Git installed locally.
-- GitHub repository access (e.g., `https://github.com/username/my-awesome-plugin`).
+- GitHub repository access (e.g., `https://github.com/username/SaaSPress_Plugin`).
 - WordPress plugin development environment.
-- SVN access if syncing with WordPress.org (optional).
 
 **Steps**
 
