@@ -1,5 +1,3 @@
-#### Title: Updating the "SaaSPress" WordPress Plugin hosted on GitHub
-
 **Overview**  
 This guide outlines the steps to update "SaaSPress" (versioned as a WordPress plugin) on GitHub, including version control, tagging, and preparing the release for distribution via WordPress.org or manual downloads.
 
