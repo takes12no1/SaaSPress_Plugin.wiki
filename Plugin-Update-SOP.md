@@ -1,5 +1,3 @@
-### Example Documentation: Managing a WordPress Plugin Update on GitHub
-
 #### Title: Updating the "SaaSPress" WordPress Plugin hosted on GitHub
 
 **Overview**  
