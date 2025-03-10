@@ -118,6 +118,36 @@ Rollback testing is essential in case an issue arises during the update, allowin
 #### Test with Multiple Rollbacks
 - It’s a good practice to test the rollback process multiple times (i.e., update to the new version, then revert back to the older version) to ensure that the rollback procedure is foolproof.
 
+#### Using `git checkout` to Revert to Previous Versions
+- If you need to perform a manual rollback using Git, the `git checkout <commit_hash>` command can be used. This command allows you to check out a specific commit, which corresponds to the previous version of the plugin.
+  - **Example usage:**
+    ```bash
+    git checkout <commit_hash>
+    ```
+    Replace `<commit_hash>` with the specific commit hash of the previous version. This will revert the files to the state they were in at that commit.
+
+- After running `git checkout`, you’ll need to **push** the changes to the repository to ensure the rollback is reflected in the remote repository.
+  - **Example usage:**
+    ```bash
+    git push origin HEAD
+    ```
+    This command pushes the changes (the reverted version) to the remote repository on the current branch.
+
+- If you're working on a separate branch, you may need to push to that specific branch:
+  - **Example usage:**
+    ```bash
+    git push origin <branch_name>
+    ```
+    Replace `<branch_name>` with the name of the branch you're working on (e.g., `main` or `development`).
+
+- After pushing, it's important to test again to ensure the rollback is complete and that the older version is functioning properly.
+
+#### Additional Git Commands
+- If you're not sure about the commit history or need to see past commits, you can use the following command to view the commit logs:
+  ```bash
+  git log
+```
+
 ### 8. Documentation and Reporting
 Keeping detailed logs and reports is crucial for transparency and tracking of the testing process.
 
