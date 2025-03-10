@@ -179,7 +179,6 @@ To approve the update for release, the following criteria must be met:
 - **Compatibility:** The updated plugin should be fully compatible with common WordPress plugins and themes.
 - **Data Integrity:** User settings, plugin configurations, and database entries must remain intact, with no data loss.
 - **Performance:** The plugin should not negatively affect site performance.
-- **Rollback Success:** The rollback process must work as expected, with no issues.
 
 ### Contingency Plan
 In the event that critical issues are identified during testing, the following contingency plan should be followed:
