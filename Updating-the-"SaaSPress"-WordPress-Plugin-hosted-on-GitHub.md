@@ -66,8 +66,8 @@ This guide outlines the steps to update "SaaSPress" (a WordPress plugin) on GitH
    - Publish the release.  
 
 5. **Verify the Update**  
-   - Install the updated plugin on a WordPress staging environment.  
-   - Ensure all features work correctly before deploying it to production.  
+   - Test the update process in a WordPress staging environment (described on the page titled "SOP for Testing WordPress Plugin Updates").
+   - Make sure the plugin updates correctly and works as expected.
 
 **Notes**  
 - Follow semantic versioning (`1.0.0 → 1.1.0` for minor updates, `2.0.0` for major changes).  
