@@ -1,4 +1,3 @@
-# SOP for Testing WordPress Plugin Updates
 **Author:** SaaSPress
 
 ## Purpose
