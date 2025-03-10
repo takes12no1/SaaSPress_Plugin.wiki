@@ -136,7 +136,7 @@ Rollback testing is essential in case an issue arises during the update, allowin
     ```bash
     git push origin <branch_name>
     ```
-    Replace `<branch_name>` with the name of the branch you're working on (e.g., `main` or `development`).
+    Replace `<branch_name>` with the name of the branch you're working on (`main`).
 
 - After pushing, it's important to test again to ensure the rollback is complete and that the older version is functioning properly.
 
