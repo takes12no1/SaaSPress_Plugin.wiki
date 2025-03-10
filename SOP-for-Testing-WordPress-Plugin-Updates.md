@@ -1,5 +1,3 @@
-**Author:** SaaSPress
-
 ## Purpose
 The purpose of this document is to outline the standard operating procedure (SOP) for testing updates to the **SaaSPress** WordPress plugin. The goal is to ensure that updates are thoroughly tested for functionality, compatibility with other plugins and themes, and stability before being released to end users. This process will also guarantee that all changes, including new features and bug fixes, are correctly integrated without causing regressions.
 
