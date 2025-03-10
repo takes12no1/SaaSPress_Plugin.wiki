@@ -21,8 +21,6 @@ To perform the update testing for the **SaaSPress** plugin, the following tools 
 - **WordPress Staging Site:** A local or hosted staging environment to test the update without affecting the live site.
 - **SaaSPress Plugin Versions:** Both the previous (e.g., version 1.0.0) and the new version (e.g., version 1.1.0) of the SaaSPress plugin.
 - **GitHub Repository Access:** Ensure access to the plugin’s GitHub repository to verify updates and confirm the update process.
-- **Debugging Tools:** Use tools such as Query Monitor and Debug Bar to track errors, warnings, and performance metrics.
-- **Browser Developer Tools:** Necessary for debugging front-end issues, including layout problems or JavaScript conflicts.
 
 ## Procedure
 
