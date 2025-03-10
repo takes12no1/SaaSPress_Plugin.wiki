@@ -74,7 +74,7 @@ This guide outlines the steps to update "SaaSPress" (a WordPress plugin) on GitH
 - Keep the changelog clear and user-friendly.  
 
 **Version History**  
-- **Last updated:** March 10, 2025  
+- **Version 1.1, Last updated:** March 10, 2025  
 - **Author:** SaaSPress
 
 ---
