@@ -14,7 +14,7 @@ This guide outlines the steps to update "SaaSPress" (a WordPress plugin) on GitH
      /*
       * Plugin Name: SaaSPress
       * Version: 1.1.0
-      * Description: A plugin that enhances SaaS integration with WordPress.
+      * Description: A plugin to manage SaaSPress resources and tools.
       */
      ```
    - Update the plugin's version number in `update-checker.php`:  
