@@ -133,6 +133,7 @@ From Version: [e.g., 1.0.0]
 To Version: [e.g., 1.1.0]
 Issues Found: [List issues or "None"]
 Status: [Pass/Fail]
+```
 
 ### Report Critical Issues
 If critical issues are identified during testing, they should be reported immediately to the development team with detailed logs and any relevant screenshots or videos. The development team will assess the issues and work on resolutions.
