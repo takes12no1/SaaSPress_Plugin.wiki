@@ -146,7 +146,7 @@ Rollback testing is essential in case an issue arises during the update, allowin
 - If you're not sure about the commit history or need to see past commits, you can use the following command to view the commit logs:
   ```bash
   git log
-```
+  ```
 
 ### 8. Documentation and Reporting
 Keeping detailed logs and reports is crucial for transparency and tracking of the testing process.
