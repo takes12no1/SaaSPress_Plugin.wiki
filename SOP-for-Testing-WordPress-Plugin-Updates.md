@@ -145,6 +145,13 @@ Rollback testing is essential in case an issue arises during the update, allowin
   ```bash
   git log
   ```
+  This will display the commit history, where you can find the specific commit hash to use with `git checkout`.
+
+- If you made any changes to the working directory and want to discard them before the rollback, use:
+  ```bash
+  git reset --hard
+  ```
+  This will reset your working directory to the latest commit and discard any uncommitted changes.
 
 ### 8. Documentation and Reporting
 Keeping detailed logs and reports is crucial for transparency and tracking of the testing process.
